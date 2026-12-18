@@ -12,6 +12,10 @@ Une présentation publique, une démonstration interactive et un moteur de déci
 
 Le code original et la documentation de ce dépôt sont sous [Apache-2.0](../LICENSE), adopté le 25 novembre 2026. Les contributions sont ouvertes selon [les règles du projet](../CONTRIBUTING.md). La fondation reste expérimentale ; la licence ne constitue pas une garantie de fonctionnement en production. Voir [le dossier licence](licensing.md).
 
+## Organisation du travail et des connaissances
+
+Le [modèle d’organisation proposé](operating-model.md) relie missions, recherche, bibliothèque, évaluation et gouvernance. Renommez un espace fictif dans le démonstrateur et parcourez la qualification d’une référence de design puis deux missions dépendantes. Les validations sont simulées ; aucun compte ni agent réel n’est utilisé.
+
 ## Le verrou d'une ressource
 
 Trois réglages compréhensibles : autoriser les agents ; autoriser l'usage pour une finalité précise ; autoriser le partage externe vers une destination précise. Une expérimentation peut rester disponible pour construire et tester, tout en étant exclue d'une candidature commerciale ou d'un portfolio.

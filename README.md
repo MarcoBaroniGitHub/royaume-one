@@ -4,7 +4,7 @@
 
 An Open Networked Ecosystem for connecting projects, knowledge, tools and AI agents — while keeping control of what each participant may read, use and share.
 
-[Explore the demonstrator](https://royaume-one.vercel.app) · [Architecture](docs/architecture.md) · [Plugin contract](docs/plugins.md) · [Business model](docs/business-model.md) · [Français](docs/README.fr.md)
+[Explore the demonstrator](https://royaume.loveproduct.one) · [Architecture](docs/architecture.md) · [Plugin contract](docs/plugins.md) · [Business model](docs/business-model.md) · [Français](docs/README.fr.md)
 
 [ChatGPT setup](docs/setup-chatgpt.md) · [Personal and professional spaces](docs/spaces.md) · [Choosing a version](docs/versioning.md)
 
@@ -24,6 +24,10 @@ A project manager tracks tasks. Royaume's proposed role is to structure the cont
 - Connect existing tools through adapters instead of replacing them.
 - Show evidence and dates instead of treating a status label as proof of autonomous execution.
 
+## Organize work and knowledge
+
+The proposed [operating model](docs/operating-model.md) maps institutions to explicit functions: missions, research, library, evaluation, governance and connectors. Try the in-memory workflow demonstrator: name a fictional realm, qualify a synthetic design reference and complete two dependent missions with separate owner approval. No real agents or accounts run.
+
 ## Try the foundation
 
 Requires Node.js 22 or newer. No dependencies, accounts or API keys are needed.
@@ -41,6 +45,7 @@ Open http://localhost:8000. The interactive example runs locally in your browser
 | Component | Current state |
 | --- | --- |
 | Presentation and interactive permission example | Implemented |
+| Mission dependencies and resource qualification | Local illustrative reducers and synthetic demo; no authentication or persistence |
 | Deny-by-default policy function | Implemented and tested on synthetic records |
 | Per-purpose access, organization/project boundaries, external sharing | Demonstrated in policy tests |
 | Derived-resource checks and revocation on next check | Demonstrated in policy tests |
